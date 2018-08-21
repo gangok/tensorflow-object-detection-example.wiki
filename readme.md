@@ -42,13 +42,19 @@ https://www.tensorflow.org/install/install_linux?hl=ko#tensorflow_gpu_support
  - cuda toolkit 9.0
  - cudnn 7.2(or above) for cuda 9.0
 
+```
+$ (obj-detect) python -c "import tensorflow as tf; print(tf.__version__)"
+1.10.0
+```
+
 ## Install the Object Detection API library
 
 ```
-# cd /opt
-# git clone https://github.com/tensorflow/models
-# cd models/research
-# protoc object_detection/protos/*.proto --python_out=.
+$ mkdir ~/obj-detect
+$ cd ~/obj-detect/
+$ git clone https://github.com/tensorflow/models
+$ cd models/research
+$ protoc object_detection/protos/*.proto --python_out=.
 ```
 
 ## Download the pretrained model binaries
