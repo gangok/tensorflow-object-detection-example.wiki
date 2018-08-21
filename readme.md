@@ -50,11 +50,10 @@ $ (obj-detect) python -c "import tensorflow as tf; print(tf.__version__)"
 ## Install the Object Detection API library
 
 ```
-$ mkdir ~/obj-detect
-$ cd ~/obj-detect/
-$ git clone https://github.com/tensorflow/models
-$ cd models/research
-$ protoc object_detection/protos/*.proto --python_out=.
+# cd /opt
+# git clone https://github.com/tensorflow/models
+# cd models/research
+# protoc object_detection/protos/*.proto --python_out=.
 ```
 
 ## Download the pretrained model binaries
