@@ -79,7 +79,7 @@ $ (obj-detect) python -c "import tensorflow as tf; print(tf.__version__)"
 
 ```
 # cd $HOME
-# git clone https://github.com/GoogleCloudPlatform/tensorflow-object-detection-example
+# git clone https://github.com/gangok/tensorflow-object-detection-example
 # cp -a tensorflow-object-detection-example/object_detection_app /opt/
 # cp /opt/object_detection_app/object-detection.service /etc/systemd/system/
 ```
