@@ -28,7 +28,7 @@ This is an example application demonstrating how
 (install miniconda)
 $ conda create --name obj-detect python=2.7 pip
 $ conda activate obj-detect
-$ (obj-detect) pip install Flask==0.12.2 WTForms==2.1 Flask_WTF==0.14.2 Werkzeug==0.12.2 flask-cors==3.0.6
+$ (obj-detect) pip install Flask==0.12.2 WTForms==2.1 Flask_WTF==0.14.2 Werkzeug==0.12.2 flask-cors==3.0.6 Pillow==5.2.0
 $ (obj-detect) pip install --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.10.0-cp27-none-linux_x86_64.whl
 $ (obj-detect) python -c "import tensorflow as tf; print(tf.__version__)"
 ...
@@ -84,14 +84,8 @@ $ (obj-detect) python -c "import tensorflow as tf; print(tf.__version__)"
 # cp /opt/object_detection_app/object-detection.service /etc/systemd/system/
 ```
 
-This application provides a simple user authentication mechanism.
- You can change the username and password by modifying the following
- part in `/opt/object_detection_app/decorator.py`.
-
-```
-USERNAME = 'username'
-PASSWORD = 'passw0rd'
-```
+A simple user authentication mechanism which originally existed was removed.
+(anybody who knows url can use this application)
 
 ## Launch the demo application
 
